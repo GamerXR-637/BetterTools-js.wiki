@@ -1,6 +1,16 @@
 # Functions
 
 
+## betterUUID(number)
+```JavaScript
+// betterUUID(number)
+// Allows you to have a custom-made UUID based on your needs
+// Input: Number how many sections to have ( Default: 3 )
+  let uuid = betterUUID()
+  console.log(uuid)
+// Output: UF7lsEa6-yuB0-Q-p2L
+```
+
 ## Randcolor(number, hash)
 ```JavaScript
 // Randcolor(number, hash)
